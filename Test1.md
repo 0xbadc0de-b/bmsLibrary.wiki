@@ -1,6 +1,6 @@
 
-https://youtu.be/bHnSKQO2w64
-https://youtu.be/C8R2eD0xZcM
+. https://youtu.be/bHnSKQO2w64
+. https://youtu.be/C8R2eD0xZcM
 o 노랑풍선 무상증자 결정(210707)
 	- 신주배정기준일: 2021-07-23
 	- 신주의 상장 예정일: 2021-08-17
