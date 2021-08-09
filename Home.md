@@ -1,3 +1,3 @@
 # Welcome to the bmsLibrary wiki!
 ## ### 
-[링크](Test1)
+[노랑풍선](노랑풍선) 분석하기
